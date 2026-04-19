@@ -1,0 +1,1267 @@
+{
+  "common": {
+    "title": "哈基米简历",
+    "subtitle": "AI 驱动简历编辑器",
+    "description": "哈基米简历是一款开源的简历编辑器，免费，隐私优先。无需注册登录，数据完全存储在本地，支持数据导出备份，确保您的简历数据随时可用。",
+    "dashboard": "仪表盘",
+    "edit": "编辑",
+    "delete": "删除",
+    "newResume": "新建简历",
+    "copy": "复制",
+    "cancel": "取消",
+    "confirm": "确认",
+    "deleteSuccess": "删除成功",
+    "deleteModuleConfirm": "确定要删除此模块吗？此操作无法撤销。",
+    "configured": "已配置",
+    "notConfigured": "未配置",
+    "undo": "撤销",
+    "redo": "重做",
+    "basicInfo": "基本信息",
+    "grammarCheck": "语法检查",
+    "aiLayout": "AI排版",
+    "noUndoHistory": "没有可撤销的操作",
+    "noRedoHistory": "没有可重做的操作",
+    "loading": "加载中...",
+    "processing": "处理中..."
+  },
+  "validation": {
+    "required": "此字段为必填项",
+    "invalidEmail": "请输入有效的邮箱地址",
+    "invalidPhone": "请输入有效的手机号码",
+    "invalidPhoneInternational": "请输入有效的国际手机号码",
+    "invalidWebsite": "请输入有效的网址",
+    "invalidGithubToken": "GitHub Token 格式不正确",
+    "minLength": "最少需要 {min} 个字符",
+    "maxLength": "最多允许 {max} 个字符",
+    "invalidFormat": "格式不正确",
+    "invalidDate": "请输入有效的日期",
+    "invalidUrl": "请输入有效的链接"
+  },
+  "emptyState": {
+    "noResumes": "暂无简历",
+    "noResumesDescription": "创建您的第一份简历，开始您的求职之旅",
+    "createFirstResume": "新建简历",
+    "noPreview": "预览区域",
+    "noPreviewDescription": "选择一份简历开始编辑",
+    "noSearchResults": "未找到结果",
+    "noSearchResultsDescription": "没有找到匹配的内容",
+    "emptyFolder": "文件夹为空",
+    "emptyFolderDescription": "此文件夹中没有任何文件"
+  },
+  "confirmDialog": {
+    "deleteResume": {
+      "title": "确认删除简历？",
+      "description": "此操作无法撤销。这将永久删除此简历，并从设备中移除数据。"
+    },
+    "deleteVersion": {
+      "title": "确认删除版本？",
+      "description": "此操作无法撤销。这将永久删除此版本。"
+    },
+    "deleteExperience": {
+      "title": "确认删除经历？",
+      "description": "此操作无法撤销。这将永久删除此工作经历。"
+    }
+  },
+  "mobile": {
+    "content": "内容",
+    "style": "样式",
+    "preview": "预览"
+  },
+  "preview": {
+    "pageEnd": "第{{page}}页结束"
+  },
+  "home": {
+    "header": {
+      "title": "哈基米简历",
+      "startButton": "开始使用",
+      "features": "功能特点",
+      "pricing": "定价",
+      "about": "关于我们",
+      "login": "登录",
+      "register": "注册",
+      "dashboard": "控制台"
+    },
+    "hero": {
+      "badge": "免费简历制作",
+      "title": "让简历制作变得简单而智能",
+      "subtitle": "哈基米简历利用 AI 技术，帮助您快速创建专业的简历。无需注册，免费使用，数据安全存储。",
+      "cta": "立即开始",
+      "secondary": "浏览模板"
+    },
+    "features": {
+      "title": "为什么选择哈基米简历？",
+      "subtitle": "我们提供一站式简历解决方案，让您的求职之路更加顺畅",
+      "ai": {
+        "badge": "AI 驱动",
+        "title": "智能识别，专业建议",
+        "description": "内置智能语法检查，自动识别不恰当的表达，提供专业的修改建议，让您的简历更加出色。",
+        "item1": "智能润色",
+        "item1_description": "AI 自动优化文案表达，让简历更专业",
+        "item2": "语法检查",
+        "item2_description": "自动检测并修正语法和拼写错误"
+      },
+      "storage": {
+        "badge": "隐私安全",
+        "title": "数据安全，隐私优先",
+        "description": "所有简历数据完全存储在您的本地设备中，无需担心隐私泄露。支持数据导出备份，确保您的简历数据随时可用。",
+        "item1": "本地文件存储",
+        "item1_description": "简历数据安全存储在您的电脑硬盘中",
+        "item2": "多种导出格式",
+        "item2_description": "支持PDF和JSON格式导出",
+        "item3": "支持数据导出备份"
+      },
+      "preview": {
+        "badge": "实时预览",
+        "title": "所见即所得",
+        "description": "边编辑边预览，实时查看简历效果。支持多种专业模板，让您的简历既美观又规范。快速导出PDF，随时投递简历。",
+        "item1": "实时预览编辑效果",
+        "item2": "多种导出格式支持"
+      }
+    },
+    "news": {
+      "label": "新闻",
+      "content": " 全新的 AI 简历优化功能已上线"
+    },
+    "cta": {
+      "title": "开启你的新职业篇章",
+      "description": "立即使用哈基米简历，创建一份令人印象深刻的简历",
+      "button": "免费开始使用"
+    },
+    "footer": {
+      "copyright": " 2025 哈基米简历. 保留所有权利.",
+      "privacy": "隐私政策",
+      "terms": "用户协议"
+    },
+    "changelog": "更新日志",
+    "faq": {
+      "title": "常见问题",
+      "items": [
+        {
+          "question": "使用哈基米简历需要付费吗？",
+          "answer": "哈基米简历目前是免费的，满足基础简历制作需求，开源版本的功能不会变更，导出PDF功能也永远不会收费。"
+        },
+        {
+          "question": "我的简历数据安全吗？",
+          "answer": "是的，非常安全。哈基米简历采用本地存储方式，您的所有数据都保存在您自己的设备上，不存在云存储，完全保护您的隐私。"
+        },
+        {
+          "question": "支持哪些简历格式导出？",
+          "answer": "目前支持导出PDF格式，确保您的简历在任何设备上都能保持一致的排版效果。未来我们还将支持更多导出格式。"
+        },
+        {
+          "question": "多设备如何同步",
+          "answer": "我们提供了导出JSON配置，您可以将简历的配置以JSON格式保存，随时随地，任何设备上都可以打开查看。"
+        },
+        {
+          "question": "自定义程度如何？",
+          "answer": "我们提供丰富的自定义操作，包括颜色、布局等，让您能够根据个人喜好和行业特点调整简历风格。"
+        }
+      ]
+    }
+  },
+  "dashboard": {
+    "sidebar": {
+      "appName": "哈基米简历",
+      "resumes": "我的简历",
+      "settings": "通用设置",
+      "templates": "简历模板",
+      "ai": "AI服务商"
+    },
+    "resumes": {
+      "created": "创建于",
+      "synced": "已备份文件夹",
+      "view": "去查看",
+      "myResume": "我的简历",
+      "create": "新建简历",
+      "newResume": "新建简历",
+      "newResumeDescription": "创建一个新简历以开始。",
+      "import": "导入简历",
+      "untitled": "未命名简历",
+      "importSuccess": "配置导入成功",
+      "importError": "配置导入失败，请检查文件格式",
+      "importDialog": {
+        "title": "导入简历",
+        "jsonTitle": "导入 JSON",
+        "jsonDescription": "导入已导出的简历配置文件（.json）",
+        "pdfTitle": "导入 PDF",
+        "pdfDescription": "使用 Gemini 自动识别生成简历结构",
+        "importing": "正在导入，请稍候...",
+        "geminiConfigRequired": "请先在 AI 服务商设置页配置 Gemini API Key 和模型 ID",
+        "pdfSuccess": "PDF 导入成功",
+        "pdfError": "PDF 导入失败，请检查 PDF 内容或 Gemini 配置"
+      },
+      "notice": {
+        "title": "注意",
+        "description": "建议在设置里中配置简历备份文件夹，防止您的数据可能会在浏览器清除缓存后丢失",
+        "goToSettings": "前往设置"
+      },
+      "deleteConfirmTitle": "确认删除简历？",
+      "deleteConfirmDescription": "此操作无法撤销。这将永久删除此简历，并从设备中移除数据。",
+      "createDialog": {
+        "title": "新建简历",
+        "description": "从空白模板开始创建新简历",
+        "tabs": {
+          "fromTemplate": "从模板创建",
+          "uploadFile": "上传文件"
+        },
+        "namePlaceholder": "姓名",
+        "switchTemplate": "切换模板",
+        "cancel": "取消",
+        "create": "创建",
+        "blankTitle": "空白简历",
+        "startFromBlank": "从空白开始",
+        "startFromTemplate": "从模板开始",
+        "blankCardDescription": "从内置默认模板创建，空白开始",
+        "blankThumbnailDescription": "一张白纸，不受任何预设干扰，自由发挥您的创意，打造完全属于您个人风格的代码级简历",
+        "createNow": "立即创建",
+        "backToGrid": "返回模板列表",
+        "blankPreviewDescription": "选择这张白纸，一切从零开始。不受任何预设干扰，打造完全属于您个人风格的代码级可控精美简历。",
+        "useThisTemplate": "就用这个模板开始",
+        "sample": {
+          "company": "Google",
+          "position": "高级软件工程师",
+          "present": "至今",
+          "workDescription": "主导前端团队，页面性能提升 40%。"
+        }
+      },
+      "aiGenerator": {
+        "button": "AI 生成",
+        "title": "AI 简历生成器",
+        "subtitle": "智能生成专业简历",
+        "successMessage": "简历生成成功！",
+        "uploadAvatar": "上传头像",
+        "uploadAvatarTitle": "上传个人头像",
+        "uploadAvatarDesc": "支持 JPG、PNG 格式，建议使用正方形照片",
+        "dragDropTitle": "拖拽文件到此处或点击上传",
+        "dragDropDesc": "支持 PDF、Word、图片等多种格式",
+        "filesUploaded": "个文件已上传",
+        "readyToGenerate": "准备就绪，可以开始生成",
+        "types": {
+          "work": "工作简历",
+          "graduate": "考研简历",
+          "intern": "实习简历",
+          "academic": "学术简历",
+          "startup": "创业简历"
+        },
+        "step1": {
+          "title": "上传文件"
+        },
+        "step2": {
+          "title": "选择简历类型"
+        },
+        "step3": {
+          "title": "补充要求",
+          "placeholder": "请输入您的额外要求，例如：我是一名前端开发工程师，有3年经验，擅长 React 和 TypeScript...",
+          "hint": "详细描述可以帮助 AI 生成更符合您需求的简历"
+        },
+        "generate": "开始生成",
+        "generating": "正在生成中...",
+        "status": {
+          "analyzing": "正在分析上传的文件...",
+          "extracting": "正在提取关键信息...",
+          "generating": "正在生成简历内容...",
+          "optimizing": "正在优化排版和格式...",
+          "completed": "生成完成！"
+        },
+        "generatedResults": "生成结果",
+        "selectHint": "点击选择您满意的简历版本",
+        "selectedCount": "已选择 {count} 个",
+        "selectedCountShort": "已选择",
+        "regenerate": "重新生成",
+        "select": "选择",
+        "selected": "已选择",
+        "confirmSelection": "确认选择"
+      }
+    },
+    "settings": {
+      "title": "设置",
+      "syncDirectory": {
+        "title": "同步目录",
+        "description": "选择一个文件夹来同步和备份您的简历。",
+        "currentSyncFolder": "当前同步文件夹",
+        "noFolderConfigured": "尚未配置同步文件夹",
+        "changeFolder": "更改文件夹",
+        "selectFolder": "选择文件夹",
+        "browserNotSupported": "您的浏览器不支持目录选择。请使用 Chrome、Edge 或 Opera 浏览器。",
+        "httpsRequired": "目录选择功能需要 HTTPS 安全连接。请通过 HTTPS 或 localhost 访问本站，或使用浏览器内置存储功能。"
+      },
+      "sync": {
+        "title": "同步目录",
+        "description": "选择一个文件夹来同步和备份您的简历。",
+        "select": "选择文件夹"
+      },
+      "ai": {
+        "title": "AI 配置",
+        "currentModel": "当前使用的模型",
+        "selectModel": "选择模型",
+        "getApiKey": "获取 API Key",
+        "doubao": {
+          "title": "豆包",
+          "description": "在火山引擎获取 API 密钥",
+          "apiKey": "API Key",
+          "modelId": "模型 ID"
+        },
+        "deepseek": {
+          "title": "DeepSeek",
+          "description": "在 DeepSeek 开放平台获取 API 密钥",
+          "apiKey": "API Key"
+        },
+        "openai": {
+          "title": "OpenAI",
+          "description": "在 OpenAI 或兼容 OpenAI 格式的开放平台获取 API 密钥",
+          "apiKey": "API Key",
+          "modelId": "模型 ID",
+          "apiEndpoint": "API 端点，如：https://openai.example.org/v1"
+        },
+        "gemini": {
+          "title": "Gemini",
+          "description": "支持润色、语法检查和 PDF 图片识别导入。推荐模型 ID：gemini-flash-latest",
+          "apiKey": "Gemini API Key",
+          "modelId": "Gemini 模型 ID"
+        },
+        "nvidia": {
+          "title": "NVIDIA NIM",
+          "description": "NVIDIA NIM 提供多种顶级开源大模型，包括 Llama、DeepSeek、Qwen 等，免费额度充足",
+          "apiKey": "NVIDIA API Key",
+          "modelId": "模型选择",
+          "selectModel": "选择模型"
+        },
+        "test": {
+          "title": "模型测试",
+          "description": "测试当前配置的 AI 模型是否正常工作",
+          "textButton": "文字测试",
+          "imageButton": "图片测试",
+          "testing": "测试中...",
+          "success": "测试成功",
+          "failed": "测试失败",
+          "logs": "详细日志",
+          "duration": "耗时",
+          "tokens": "Token 使用",
+          "response": "响应内容",
+          "noConfig": "请先配置 API Key 和模型"
+        }
+      }
+    },
+    "templates": {
+      "title": "模板",
+      "useTemplate": "使用此模板",
+      "preview": "预览",
+      "switchTemplate": "切换模版",
+      "classic": {
+        "name": "经典模板",
+        "description": "传统简约的简历布局，适合大多数求职场景"
+      },
+      "modern": {
+        "name": "两栏布局",
+        "description": "经典两栏，突出个人特色"
+      },
+      "leftRight": {
+        "name": "模块标题背景色",
+        "description": "模块标题背景鲜明，突出美观特色"
+      },
+      "timeline": {
+        "name": "时间轴布局",
+        "description": "时间轴风格，突出经历的时间顺序"
+      },
+      "minimalist": {
+        "name": "极简模板",
+        "description": "大面积留白，干净纯粹的排版风格"
+      },
+
+      "elegant": {
+        "name": "优雅模板",
+        "description": "居中标题单列设计，具有高级感的分隔线"
+      },
+      "creative": {
+        "name": "创意模板",
+        "description": "视觉错落设计，灵动活泼展现个性"
+      }
+    }
+  },
+  "pdfExport": {
+    "button": {
+      "export": "导出",
+      "exportPdf": "PDF",
+      "exportWord": "Word",
+      "exportJson": "JSON配置",
+      "exporting": "导出中...",
+      "exportingJson": "导出中...",
+      "exportingWord": "导出中...",
+      "print": "PDF(备份)"
+    },
+    "toast": {
+      "success": "PDF导出成功",
+      "error": "PDF导出失败",
+      "jsonSuccess": "配置导出成功",
+      "jsonError": "配置导出失败",
+      "wordSuccess": "Word导出成功",
+      "wordError": "Word导出失败"
+    }
+  },
+  "workbench": {
+    "sidePanel": {
+      "layout": {
+        "title": "布局",
+        "addCustomSection": "添加模块",
+        "addCustomSectionOption": "添加自定义模块",
+        "standardSections": {
+          "skills": "专业技能",
+          "experience": "工作经验",
+          "projects": "项目经历",
+          "education": "教育经历"
+        }
+      },
+      "theme": {
+        "title": "主题色",
+        "custom": "自定义"
+      },
+      "typography": {
+        "title": "排版",
+        "font": {
+          "title": "字体",
+          "sans": "无衬线体",
+          "serif": "衬线体",
+          "mono": "等宽体"
+        },
+        "lineHeight": {
+          "title": "行高",
+          "normal": "默认",
+          "relaxed": "适中",
+          "loose": "宽松"
+        },
+        "baseFontSize": {
+          "title": "基础字号"
+        },
+        "headerSize": {
+          "title": "模块标题字号"
+        },
+        "subheaderSize": {
+          "title": "模块项一级标题字号"
+        }
+      },
+      "spacing": {
+        "title": "间距",
+        "pagePadding": {
+          "title": "页边距"
+        },
+        "sectionSpacing": {
+          "title": "模块间距"
+        },
+        "paragraphSpacing": {
+          "title": "段落间距"
+        }
+      },
+      "mode": {
+        "title": "模式",
+        "useIconMode": {
+          "title": "图标模式"
+        },
+        "centerSubtitle": {
+          "title": "副标题居中"
+        },
+        "flexibleHeaderLayout": {
+          "title": "长标题模式"
+        }
+      },
+      "beautify": {
+        "title": "智能美化",
+        "autoBeautify": "一键美化",
+        "beautifying": "美化中...",
+        "aiLayout": "AI排版对话",
+        "success": "美化完成！评分：{score}分",
+        "error": "美化失败，请重试"
+      }
+    },
+    "basicPanel": {
+      "title": "资料",
+      "basicField": "基础字段",
+      "customField": "自定义字段",
+      "githubContributions": "Github贡献",
+      "layout": "布局",
+      "layoutLeft": "居左",
+      "layoutCenter": "居中",
+      "layoutRight": "居右",
+      "avatar": "头像",
+      "customFields": {
+        "placeholders": {
+          "label": "标签",
+          "value": "值"
+        },
+        "addButton": "添加自定义字段"
+      },
+      "basicFields": {
+        "name": "姓名",
+        "title": "职位",
+        "email": "邮箱",
+        "phone": "电话",
+        "website": "个人网站",
+        "location": "地址",
+        "birthDate": "生日",
+        "employementStatus": "状态"
+      },
+      "fieldVisibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      }
+    },
+    "experiencePanel": {
+      "title": "工作经历",
+      "addButton": "添加工作经历",
+      "defaultProject": {
+        "company": "某科技有限公司",
+        "position": "高级前端工程师",
+        "date": "2020-至今",
+        "details": "负责公司核心产品..."
+      },
+      "placeholders": {
+        "company": "请输入公司名称",
+        "position": "请输入职位",
+        "date": "请输入工作时间",
+        "details": "请输入工作职责和成就"
+      }
+    },
+    "experienceItem": {
+      "labels": {
+        "company": "公司名称",
+        "position": "岗位",
+        "date": "工作时间",
+        "details": "工作职责"
+      },
+      "placeholders": {
+        "company": "请输入公司名称",
+        "position": "如：前端工程师",
+        "date": "如：2020-至今",
+        "details": "描述你在这份工作中的职责和成就"
+      },
+      "buttons": {
+        "edit": "编辑",
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除"
+      },
+      "visibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      }
+    },
+    "projectPanel": {
+      "title": "项目经历",
+      "addButton": "添加项目",
+      "defaultProject": {
+        "name": "个人项目",
+        "description": "项目描述",
+        "role": "负责内容",
+        "technologies": "技术栈",
+        "date": "2023.01 - 2023.06"
+      },
+      "placeholders": {
+        "name": "项目名称",
+        "description": "简要描述项目背景和目标",
+        "role": "你在项目中的角色和职责",
+        "technologies": "使用的技术和工具",
+        "date": "项目时间范围",
+        "link": "项目链接"
+      }
+    },
+    "projectItem": {
+      "labels": {
+        "name": "项目名称",
+        "role": "项目角色",
+        "date": "项目时间",
+        "description": "项目描述",
+        "link": "项目链接"
+      },
+      "placeholders": {
+        "name": "请输入项目名称",
+        "role": "你在项目中的角色",
+        "date": "项目时间范围",
+        "description": "简要描述项目背景和目标",
+        "link": "项目链接（可选）"
+      },
+      "buttons": {
+        "edit": "编辑",
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除"
+      },
+      "visibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      }
+    },
+    "educationPanel": {
+      "title": "教育背景",
+      "addButton": "添加教育经历",
+      "defaultProject": {
+        "school": "学校名称",
+        "degree": "学历",
+        "major": "专业",
+        "date": "2020.09 - 2024.06"
+      },
+      "placeholders": {
+        "school": "请输入学校名称",
+        "degree": "请选择学历",
+        "major": "请输入专业名称",
+        "date": "请输入就读时间范围"
+      }
+    },
+    "educationItem": {
+      "labels": {
+        "school": "学校名称",
+        "degree": "学历",
+        "major": "专业",
+        "date": "就读时间",
+        "description": "学校简介",
+        "gpa": "GPA",
+        "startDate": "开始时间",
+        "endDate": "结束时间"
+      },
+      "placeholders": {
+        "school": "请输入学校名称",
+        "degree": "请选择学历",
+        "major": "请输入专业名称",
+        "date": "请输入就读时间范围",
+        "description": "请输入学校简介",
+        "gpa": "请输入GPA"
+      },
+      "buttons": {
+        "edit": "编辑",
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除"
+      },
+      "visibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      }
+    }
+  },
+  "field": {
+    "selectDate": "选择日期",
+    "enterYear": "输入年份",
+    "toPresent": "至今"
+  },
+  "richEditor": {
+    "bold": "加粗",
+    "italic": "斜体",
+    "underline": "下划线",
+    "textColor": "文字颜色",
+    "backgroundColor": "背景颜色",
+    "alignLeft": "左对齐",
+    "alignCenter": "居中对齐",
+    "alignRight": "右对齐",
+    "alignJustify": "两端对齐",
+    "bulletList": "无序列表",
+    "orderedList": "有序列表",
+    "undo": "撤销",
+    "redo": "重做",
+    "aiPolish": "AI 润色",
+    "paragraph": "正文",
+    "heading1": "标题 1",
+    "heading2": "标题 2",
+    "heading3": "标题 3",
+    "colors": {
+      "black": "黑色",
+      "darkGray": "深灰",
+      "gray": "灰色",
+      "red": "红色",
+      "orange": "橙色",
+      "orangeYellow": "橙黄",
+      "yellow": "黄色",
+      "yellowGreen": "黄绿",
+      "green": "绿色",
+      "cyan": "青色",
+      "lightBlue": "浅蓝",
+      "blue": "蓝色",
+      "purple": "紫色",
+      "magenta": "紫红",
+      "pink": "粉色"
+    }
+  },
+  "iconSelector": {
+    "all": "全部",
+    "searchPlaceholder": "搜索图标...",
+    "noMatchingIcons": "未找到匹配的图标",
+    "tryOtherKeywords": "请尝试其他搜索关键词",
+    "selectOtherCategory": "请选择其他分类",
+    "categories": {
+      "personal": "个人信息",
+      "education": "教育背景",
+      "experience": "工作经验",
+      "skills": "技能",
+      "languages": "语言",
+      "projects": "项目",
+      "achievements": "成就证书",
+      "hobbies": "兴趣爱好",
+      "social": "社交媒体",
+      "others": "其他"
+    },
+    "icons": {
+      "user": "用户",
+      "email": "邮箱",
+      "phone": "电话",
+      "address": "地址",
+      "website": "网站",
+      "mobile": "手机",
+      "education": "学历",
+      "school": "学校",
+      "major": "专业",
+      "library": "图书馆",
+      "scholarship": "奖学金",
+      "work": "工作",
+      "company": "公司",
+      "office": "办公室",
+      "dateRange": "日期范围",
+      "workTime": "工作时间",
+      "programming": "编程",
+      "system": "系统",
+      "database": "数据库",
+      "terminal": "终端",
+      "techStack": "技术栈",
+      "language": "语言",
+      "speaking": "口语",
+      "communication": "交流",
+      "project": "项目",
+      "branch": "分支",
+      "release": "发布",
+      "target": "目标",
+      "trophy": "奖杯",
+      "medal": "奖牌",
+      "star": "星级",
+      "interest": "兴趣",
+      "music": "音乐",
+      "art": "艺术",
+      "photography": "摄影",
+      "linkedin": "领英",
+      "twitter": "推特",
+      "facebook": "脸书",
+      "instagram": "照片",
+      "profile": "简介",
+      "review": "审核",
+      "filter": "筛选",
+      "link": "链接",
+      "salary": "薪资",
+      "idea": "创意",
+      "send": "发送",
+      "share": "分享",
+      "settings": "设置",
+      "search": "搜索",
+      "flag": "标记",
+      "bookmark": "收藏",
+      "thumbsUp": "点赞",
+      "skill": "技能"
+    }
+  },
+  "photoConfig": {
+    "title": "头像设置",
+    "description": "自定义您的简历头像",
+    "upload": {
+      "title": "在线链接",
+      "dragHint": "拖拽或点击上传图片",
+      "sizeLimit": "图片大小不能超过2MB",
+      "typeLimit": "请上传图片文件",
+      "urlPlaceholder": "输入图片链接",
+      "invalidUrl": "图片链接无效或无法访问，请尝试使用其他图片链接",
+      "timeout": "加载超时",
+      "loadError": "图片加载失败"
+    },
+    "config": {
+      "aspectRatio": "宽高比",
+      "size": "尺寸",
+      "width": "宽度",
+      "height": "高度",
+      "border-radius": "圆角",
+      "widthPlaceholder": "宽度",
+      "heightPlaceholder": "高度",
+      "ratios": {
+        "1:1": "1:1 正方形",
+        "4:3": "4:3 横版",
+        "3:4": "3:4 竖版",
+        "16:9": "16:9 宽屏",
+        "custom": "自定义"
+      },
+      "borderRadius": {
+        "none": "无",
+        "medium": "中等",
+        "full": "圆形",
+        "custom": "自定义",
+        "customPlaceholder": "自定义圆角大小"
+      }
+    },
+    "actions": {
+      "reset": "重置",
+      "close": "关闭",
+      "cancel": "取消",
+      "removePhoto": "删除头像"
+    }
+  },
+  "previewDock": {
+    "switchTemplate": "切换模版",
+    "grammarCheck": {
+      "idle": "AI语法纠错",
+      "checking": "检查中...",
+      "configurePrompt": "请先配置 ApiKey 和 模型Id",
+      "configureButton": "去配置",
+      "errorToast": "语法检查失败，请重试"
+    },
+    "sidePanel": {
+      "expand": "展开侧边栏",
+      "collapse": "收起侧边栏"
+    },
+    "editPanel": {
+      "expand": "展开编辑面板",
+      "collapse": "收起编辑面板"
+    },
+    "previewPanel": {
+      "expand": "展开预览面板",
+      "collapse": "收起预览面板"
+    },
+    "github": "GitHub",
+    "backToDashboard": "返回仪表盘",
+    "copyResume": {
+      "tooltip": "复制简历",
+      "success": "简历复制成功",
+      "error": "简历复制失败"
+    },
+    "export": {
+      "tooltip": "导出简历",
+      "pdf": "导出PDF",
+      "json": "导出JSON",
+      "print": "导出PDF(备份）"
+    },
+    "autoOnePage": {
+      "tooltip": "自动一页纸",
+      "enabled": "已开启一页纸模式",
+      "disabled": "已关闭一页纸模式",
+      "cannotFit": "内容较多，已尽量压缩但无法完美一页，建议精简内容, 也可在此基础上调节页边距、字体大小等左侧设置栏选项"
+    },
+    "aiLayout": {
+      "tooltip": "AI智能排版"
+    }
+  },
+  "aiPolishDialog": {
+    "title": "AI 润色",
+    "description": {
+      "polishing": "正在为您润色内容...",
+      "finished": "已经为您优化了内容，请查看效果"
+    },
+    "error": {
+      "configRequired": "请先配置 AI 模型",
+      "polishFailed": "润色失败",
+      "applied": "已应用润色内容"
+    },
+    "content": {
+      "original": "原始内容",
+      "polished": "润色后的内容"
+    },
+    "button": {
+      "regenerate": "重新生成",
+      "generating": "生成中...",
+      "apply": "应用内容"
+    }
+  },
+  "templates": {
+    "switchTemplate": "切换模板"
+  },
+  "themeModal": {
+    "delete": {
+      "title": "确定要删除吗",
+      "description": "您确定要删除{title}吗？",
+      "confirmText": "删除",
+      "cancelText": "取消"
+    }
+  },
+  "grammarCheck": {
+    "title": "AI 语法检查",
+    "description": "发现 {count} 个建议优化项",
+    "exit": "退出检查",
+    "spelling": "错别字",
+    "punctuation": "标点符号",
+    "original": "原文",
+    "error_point": "错误点",
+    "suggestion": "建议修改",
+    "reason": "原因",
+    "accept": "应用",
+    "ignore": "忽略",
+    "found_issues": "发现 {count} 个问题",
+    "applied_success": "已应用修改",
+    "apply_error": "未找到对应文本，无法自动修改",
+    "no_errors_title": "太棒了！",
+    "no_errors_desc": "文档非常完美，没有发现任何错别字或标点错误。"
+  },
+  "aiLayoutChat": {
+    "title": "AI 智能排版",
+    "description": "通过自然语言描述您的排版需求，AI 将帮您优化简历布局",
+    "placeholder": {
+      "empty": "开始与 AI 对话，描述您的排版需求",
+      "input": "输入您的排版需求，如：将教育经历移到最上面..."
+    },
+    "preview": {
+      "title": "预览效果",
+      "empty": "AI 修改建议将在这里显示"
+    },
+    "error": {
+      "configRequired": "请先配置 AI 模型",
+      "noResume": "请先打开一份简历",
+      "requestFailed": "请求失败，请重试",
+      "applyFailed": "应用修改失败"
+    },
+    "success": {
+      "backupCreated": "已创建备份文件：{fileName}",
+      "applied": "排版修改已应用"
+    },
+    "button": {
+      "reset": "重置对话",
+      "apply": "应用修改"
+    }
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "description": "了解我们如何收集、使用和保护您的个人信息",
+    "lastUpdated": "最后更新日期：2025年1月",
+    "backToHome": "← 返回首页",
+    "intro": {
+      "title": "引言",
+      "content": "哈基米简历（以下简称「我们」）非常重视您的隐私保护。本隐私政策旨在向您说明我们如何收集、使用、存储和保护您的个人信息。使用我们的服务即表示您同意本隐私政策的条款。"
+    },
+    "dataCollection": {
+      "title": "数据收集",
+      "content": "我们收集的信息类型包括：",
+      "items": [
+        "简历内容：您创建和编辑的简历信息，包括个人基本信息、工作经历、教育背景等。",
+        "配置信息：您对简历模板、样式、主题等的个性化设置。",
+        "使用数据：您使用我们服务的相关数据，如访问时间、功能使用情况等。"
+      ]
+    },
+    "dataUsage": {
+      "title": "数据使用",
+      "content": "我们收集的信息将用于：",
+      "items": [
+        "提供简历编辑和导出服务。",
+        "通过 AI 技术优化您的简历内容，包括语法检查、内容润色和智能排版等功能。",
+        "改进我们的产品和服务质量。"
+      ]
+    },
+    "dataStorage": {
+      "title": "数据存储",
+      "content": "您的简历数据默认存储在您的本地设备中。我们采用本地存储技术，确保您的数据不会上传到我们的服务器。您可以选择配置同步目录，将简历数据备份到您指定的本地文件夹。所有数据完全由您自己掌控。"
+    },
+    "aiProcessing": {
+      "title": "AI 数据处理说明",
+      "notice": "重要提示：第三方 AI 服务",
+      "content": "当您使用我们的 AI 功能（如语法检查、内容润色、智能排版等）时，您的简历内容将被发送到第三方 AI 服务提供商进行处理。请注意：",
+      "items": [
+        "您的简历内容将通过 API 发送到您配置的 AI 服务提供商（如 OpenAI、DeepSeek、Gemini、豆包等）。",
+        "不同的 AI 服务提供商有不同的数据处理政策，请查阅相应服务商的隐私政策。",
+        "我们建议您在使用 AI 功能前，仔细阅读并理解您所选择的 AI 服务商的隐私政策。",
+        "您可以选择不使用 AI 功能，或者使用自己部署的本地 AI 模型来保护隐私。"
+      ]
+    },
+    "thirdParty": {
+      "title": "第三方服务",
+      "content": "我们的服务可能涉及以下第三方服务提供商：",
+      "items": [
+        "OpenAI：提供 AI 文本处理服务。",
+        "DeepSeek：提供 AI 文本处理服务。",
+        "Google Gemini：提供 AI 文本和图像处理服务。",
+        "豆包（火山引擎）：提供 AI 文本处理服务。"
+      ]
+    },
+    "userRights": {
+      "title": "用户权利",
+      "content": "您对自己的数据拥有以下权利：",
+      "items": [
+        "访问权：您可以随时查看和访问您的简历数据。",
+        "删除权：您可以随时删除您的简历数据。",
+        "导出权：您可以导出您的简历数据（支持 PDF 和 JSON 格式）。"
+      ]
+    },
+    "security": {
+      "title": "数据安全",
+      "content": "我们采用本地存储技术，您的简历数据存储在您自己的设备上，大大降低了数据泄露的风险。我们建议您定期备份重要数据，并妥善保管您的设备。"
+    },
+    "updates": {
+      "title": "隐私政策更新",
+      "content": "我们可能会不时更新本隐私政策。更新后的政策将在本页面发布，建议您定期查阅。继续使用我们的服务即表示您接受更新后的隐私政策。"
+    },
+    "contact": {
+      "title": "联系我们",
+      "content": "如果您对本隐私政策有任何疑问或建议，请通过我们的 GitHub 仓库提交 Issue 与我们联系。"
+    }
+  },
+  "errors": {
+    "ai": {
+      "serviceUnavailable": "AI 服务暂时不可用",
+      "serviceUnavailableSuggestion": "AI 服务暂时无法访问，您可以手动编辑内容，或稍后再试",
+      "requestFailed": "AI 请求失败",
+      "requestFailedSuggestion": "请求处理失败，请检查网络连接后重试，或手动编辑内容",
+      "responseInvalid": "AI 返回内容格式错误",
+      "responseInvalidSuggestion": "AI 返回的数据格式不正确，请重试或手动编辑内容",
+      "rateLimit": "AI 服务请求频率超限",
+      "rateLimitSuggestion": "请求过于频繁，请等待几分钟后重试",
+      "apiKeyInvalid": "AI API 密钥无效",
+      "apiKeyInvalidSuggestion": "请检查您的 API Key 配置是否正确，或前往设置页面重新配置",
+      "fallbackTitle": "手动编辑",
+      "fallbackDescription": "AI 服务不可用，您可以手动编辑内容"
+    },
+    "pdf": {
+      "exportFailed": "PDF 导出失败",
+      "exportFailedSuggestion": "导出失败，请尝试使用浏览器打印功能或稍后重试",
+      "serverUnavailable": "PDF 服务器不可用",
+      "serverUnavailableSuggestion": "PDF 服务器暂时无法访问，已自动切换到浏览器打印模式",
+      "generationError": "PDF 生成错误",
+      "generationErrorSuggestion": "PDF 生成过程中出现错误，请尝试使用浏览器打印功能",
+      "fallbackToPrint": "使用浏览器打印",
+      "fallbackToPrintDescription": "服务器端导出失败，已切换到浏览器打印模式"
+    },
+    "image": {
+      "loadFailed": "图片加载失败",
+      "loadFailedSuggestion": "图片无法加载，已显示占位图，请检查图片链接是否正确",
+      "timeout": "图片加载超时",
+      "timeoutSuggestion": "图片加载超时，已显示占位图，请检查网络连接或使用其他图片",
+      "placeholderAlt": "图片占位符"
+    },
+    "network": {
+      "error": "网络连接错误",
+      "errorSuggestion": "网络连接出现问题，请检查您的网络设置后重试",
+      "timeout": "网络请求超时",
+      "timeoutSuggestion": "请求超时，请检查网络连接后重试",
+      "offline": "网络已断开",
+      "offlineSuggestion": "您的网络连接已断开，请检查网络设置后重试",
+      "online": "网络已连接"
+    },
+    "unknown": "发生未知错误",
+    "unknownSuggestion": "发生了未知错误，请刷新页面或稍后重试",
+    "retry": "重试",
+    "cancel": "取消",
+    "goToSettings": "前往设置"
+  },
+  "terms": {
+    "title": "用户协议",
+    "description": "使用哈基米简历服务前请仔细阅读本协议",
+    "lastUpdated": "最后更新日期：2025年1月",
+    "backToHome": "← 返回首页",
+    "intro": {
+      "title": "引言",
+      "content": "欢迎使用哈基米简历！本用户协议（以下简称「本协议」）是您与哈基米简历之间关于使用我们服务的法律协议。使用我们的服务即表示您同意遵守本协议的所有条款。"
+    },
+    "acceptance": {
+      "title": "协议接受",
+      "content": "通过访问或使用我们的服务，您表示您已阅读、理解并同意受本协议的约束。如果您不同意本协议的任何条款，请勿使用我们的服务。"
+    },
+    "usage": {
+      "title": "使用条款",
+      "content": "在使用我们的服务时，您同意：",
+      "items": [
+        "仅将服务用于合法目的。",
+        "不上传、存储或传播任何违法、有害、侵权或不当的内容。",
+        "不尝试破坏、干扰或损害我们的服务或系统。",
+        "不使用自动化工具（如爬虫、机器人等）访问我们的服务，除非获得明确授权。"
+      ]
+    },
+    "aiServices": {
+      "title": "AI 服务使用条款",
+      "notice": "重要提示：第三方 AI 服务",
+      "content": "本应用提供的 AI 功能（包括但不限于语法检查、内容润色、智能排版、PDF 导入识别等）依赖于第三方 AI 服务提供商。使用这些功能时：",
+      "items": [
+        "您需要自行配置 AI 服务提供商的 API Key，并承担相关费用。",
+        "您的简历内容将被发送到您选择的第三方 AI 服务进行处理。",
+        "AI 生成的内容仅供参考，我们不对 AI 生成内容的准确性、完整性或适用性承担责任。",
+        "您应自行判断并决定是否采用 AI 生成的建议。"
+      ]
+    },
+    "intellectualProperty": {
+      "title": "知识产权",
+      "content": "哈基米简历及其原始内容、功能和特性均受著作权、商标和其他知识产权法律的保护。未经我们事先书面同意，您不得复制、修改、分发、展示或以其他方式使用我们的知识产权。"
+    },
+    "userContent": {
+      "title": "用户内容",
+      "content": "您创建的简历内容归您所有。我们不会主张对您简历内容的所有权。您对自己创建的内容负全部责任。"
+    },
+    "disclaimer": {
+      "title": "免责声明",
+      "content": "我们的服务按「现状」提供，不提供任何明示或暗示的保证，包括但不限于：",
+      "items": [
+        "服务的连续性、安全性或无错误性。",
+        "AI 生成内容的准确性、可靠性或适用性。",
+        "第三方 AI 服务的数据处理方式和隐私保护措施。"
+      ]
+    },
+    "limitation": {
+      "title": "责任限制",
+      "content": "在法律允许的最大范围内，我们不对因使用或无法使用我们的服务而导致的任何直接、间接、附带、特殊或后果性损害承担责任，包括但不限于数据丢失、利润损失或业务中断。"
+    },
+    "modifications": {
+      "title": "协议修改",
+      "content": "我们保留随时修改本协议的权利。修改后的协议将在本页面发布。继续使用我们的服务即表示您接受修改后的协议。"
+    },
+    "termination": {
+      "title": "服务终止",
+      "content": "我们保留随时暂停或终止服务的权利，无需事先通知。您也可以随时停止使用我们的服务。服务终止后，本协议中应当存续的条款将继续有效。"
+    },
+    "governingLaw": {
+      "title": "适用法律",
+      "content": "本协议受中华人民共和国法律管辖，并按其解释。"
+    },
+    "contact": {
+      "title": "联系我们",
+      "content": "如果您对本用户协议有任何疑问或建议，请通过我们的 GitHub 仓库提交 Issue 与我们联系。"
+    }
+  },
+  "smartOptimize": {
+    "modes": {
+      "quick": {
+        "label": "快速优化",
+        "description": "快速检查并修复常见问题",
+        "estimatedTime": "约 10 秒"
+      },
+      "full": {
+        "label": "全面优化",
+        "description": "深度分析并优化所有内容",
+        "estimatedTime": "约 30 秒"
+      },
+      "targeted": {
+        "label": "定向优化",
+        "description": "针对特定职位进行优化",
+        "estimatedTime": "约 20 秒"
+      }
+    },
+    "progress": {
+      "quick": ["正在分析简历结构...", "检测内容质量...", "生成优化建议..."],
+      "full": ["深度分析简历内容...", "检查 ATS 兼容性...", "优化关键词匹配...", "改进表达方式...", "生成完整报告..."],
+      "targeted": ["分析目标职位...", "匹配关键词...", "优化相关内容...", "生成优化报告..."]
+    },
+    "errors": {
+      "noResume": "请先选择一份简历",
+      "noAIConfig": "请先配置 AI 服务",
+      "optimizeFailed": "优化失败",
+      "optimizeFailedRetry": "优化失败，请重试"
+    },
+    "success": {
+      "optimizeComplete": "优化完成！",
+      "applied": "已应用: {{title}}",
+      "appliedAll": "已应用所有优化建议"
+    },
+    "result": {
+      "optimizing": "优化中...",
+      "smartOptimize": "智能优化",
+      "optimizingProgress": "优化中 {{progress}}%",
+      "title": "智能优化进行中",
+      "reportTitle": "优化报告",
+      "progressLabel": "优化进度",
+      "appliedCount": "{{applied}} / {{total}} 已应用"
+    },
+    "types": {
+      "content": "内容",
+      "structure": "结构",
+      "keyword": "关键词",
+      "grammar": "语法"
+    },
+    "suggestions": {
+      "title": "优化建议",
+      "defaultDescription": "AI 分析完成，请查看详细建议",
+      "summary": "AI 分析完成"
+    }
+  },
+  "aiResumeGenerator": {
+    "errors": {
+      "noAIConfig": "请先配置 AI 服务",
+      "keywordExtractFailed": "关键词提取失败",
+      "noFilesOrPrompt": "请上传文件或输入提示词",
+      "analyzeFailed": "分析失败",
+      "analyzeFailedRetry": "分析失败，请重试",
+      "generateFailed": "生成失败，请重试",
+      "regenerateFailed": "重新生成失败",
+      "noResumeSelected": "请先选择一份简历",
+      "versionLimitReached": "已达到版本上限（10个），请先删除部分版本",
+      "versionNameRequired": "请输入版本名称",
+      "noResumeData": "无法获取简历数据",
+      "invalidJSON": "无效的 JSON 文件格式",
+      "importFailed": "导入失败：文件格式不正确或已损坏",
+      "saveFailed": "保存简历失败",
+      "selectAtLeastOne": "请选择至少一份简历"
+    },
+    "status": {
+      "analyzingMaterials": "正在分析材料...",
+      "preparingGenerate": "正在准备生成...",
+      "generatingParallel": "正在并行生成 {{count}} 份简历...",
+      "completed": "已完成 {{completed}}/{{total}} 份简历 (已用时 {{elapsed}}秒)",
+      "generateComplete": "生成完成！共耗时 {{time}} 秒"
+    },
+    "defaults": {
+      "generatedResume": "AI生成简历",
+      "importedResume": "导入的简历",
+      "untitledResume": "未命名简历",
+      "variant": "风格{{number}}",
+      "generatedContent": "生成的内容",
+      "versionName": "版本 {{number}} - {{date}}"
+    },
+    "success": {
+      "versionSaved": "版本保存成功",
+      "versionSwitched": "已切换到: {{name}}",
+      "versionDeleted": "已删除: {{name}}"
+    },
+    "ui": {
+      "targetJobDesc": "目标职位描述（可选）",
+      "targetJobPlaceholder": "粘贴目标职位的JD内容，AI将提取关键词并优化简历匹配度...",
+      "keywordHint": "输入JD后点击提取关键词，AI将根据关键词优化简历内容",
+      "extracting": "提取中...",
+      "extractKeywords": "提取关键词",
+      "extractedKeywords": "提取的关键词",
+      "keywordCount": "{{count}} 个",
+      "keywordOptimizeHint": "AI将根据这些关键词优化您的简历内容，提高与目标职位的匹配度",
+      "supplementInfo": "补充关键信息",
+      "supplementHint": "请回答以下问题，帮助 AI 生成更准确的简历",
+      "missingInfo": "简历缺少以下信息：{{fields}}"
+    }
+  },
+  "editor": {
+    "header": {
+      "resumeName": "简历名称",
+      "coverLetter": "求职信"
+    },
+    "sidePanel": {
+      "fonts": {
+        "sans": "无衬线体",
+        "serif": "衬线体",
+        "mono": "等宽体"
+      },
+      "lineHeight": {
+        "normal": "默认",
+        "relaxed": "适中",
+        "loose": "宽松"
+      },
+      "beautify": {
+        "title": "智能美化",
+        "description": "自动美化排版",
+        "button": "一键美化",
+        "beautifying": "美化中...",
+        "aiLayoutChat": "AI排版对话",
+        "success": "美化完成！评分：{{score}}分",
+        "error": "美化失败，请重试"
+      },
+      "aiAssistant": "AI 简历助手"
+    },
+    "assistant": {
+      "title": "AI 简历助手",
+      "experienceApplied": "经历扩展已应用",
+      "quantifyApplied": "量化建议已应用",
+      "fixApplied": "已应用修复建议: {{title}}"
+    },
+    "layoutChat": {
+      "requestFailed": "请求失败 ({{status}})",
+      "requestFailedSimple": "请求失败",
+      "previewCancelled": "已取消预览",
+      "previewing": "预览中",
+      "resetSize": "重置大小",
+      "cancelPreview": "取消预览",
+      "confirmApply": "确认应用"
+    }
+  },
+  "pdfExport": {
+    "errors": {
+      "exportFailed": "导出失败: {{status}}",
+      "defaultFileName": "简历"
+    }
+  }
+}

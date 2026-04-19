@@ -1,0 +1,15 @@
+{
+  "auditConfig": {
+    "level": "moderate"
+  },
+  "overrides": {
+    "@vercel/analytics": {
+      "next": "^14.2.20"
+    }
+  },
+  "pnpm": {
+    "overrides": {
+      "next@<14.2.20": "^14.2.20"
+    }
+  }
+}

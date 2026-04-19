@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Alibaba PuHuiTi";
+  src: local("PingFang SC"), local("Microsoft YaHei"), local("Noto Sans SC");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alibaba PuHuiTi";
+  src: local("PingFang SC"), local("Microsoft YaHei"), local("Noto Sans SC");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}

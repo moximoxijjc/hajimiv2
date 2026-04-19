@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="miGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B9D"/>
+      <stop offset="30%" style="stop-color:#FF8E72"/>
+      <stop offset="70%" style="stop-color:#FFB347"/>
+      <stop offset="100%" style="stop-color:#FF6B9D"/>
+    </linearGradient>
+    <linearGradient id="miGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF8E72"/>
+      <stop offset="50%" style="stop-color:#FFB347"/>
+      <stop offset="100%" style="stop-color:#FF6B9D"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 背景装饰圆 -->
+  <circle cx="100" cy="100" r="90" fill="#FFF5F8" opacity="0.5"/>
+  
+  <!-- 艺术字 "米" -->
+  <g filter="url(#glow)">
+    <!-- 横 - 带弧度 -->
+    <path d="M35 100 Q100 92, 165 100" stroke="url(#miGrad)" stroke-width="14" stroke-linecap="round" fill="none"/>
+    
+    <!-- 竖 - 带弧度 -->
+    <path d="M100 30 Q98 100, 100 170" stroke="url(#miGrad)" stroke-width="14" stroke-linecap="round" fill="none"/>
+    
+    <!-- 左上撇 -->
+    <path d="M100 100 Q80 70, 50 40" stroke="url(#miGrad2)" stroke-width="11" stroke-linecap="round" fill="none"/>
+    
+    <!-- 右上捺 -->
+    <path d="M100 100 Q120 70, 150 40" stroke="url(#miGrad2)" stroke-width="11" stroke-linecap="round" fill="none"/>
+    
+    <!-- 左下撇 -->
+    <path d="M100 100 Q80 130, 50 160" stroke="url(#miGrad2)" stroke-width="11" stroke-linecap="round" fill="none"/>
+    
+    <!-- 右下捺 -->
+    <path d="M100 100 Q120 130, 150 160" stroke="url(#miGrad2)" stroke-width="11" stroke-linecap="round" fill="none"/>
+  </g>
+  
+  <!-- 中心装饰 -->
+  <circle cx="100" cy="100" r="10" fill="url(#miGrad)" filter="url(#softGlow)"/>
+  <circle cx="100" cy="100" r="5" fill="#FFFFFF"/>
+  
+  <!-- 四角装饰点 -->
+  <circle cx="50" cy="40" r="5" fill="#FFB6C1" opacity="0.7"/>
+  <circle cx="150" cy="40" r="5" fill="#FFB6C1" opacity="0.7"/>
+  <circle cx="50" cy="160" r="5" fill="#FFB6C1" opacity="0.7"/>
+  <circle cx="150" cy="160" r="5" fill="#FFB6C1" opacity="0.7"/>
+</svg>

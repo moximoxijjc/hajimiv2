@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <!-- 猫咪渐变 -->
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5F8"/>
+      <stop offset="100%" style="stop-color:#FFE4EC"/>
+    </linearGradient>
+    <linearGradient id="earInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB6C1"/>
+      <stop offset="100%" style="stop-color:#FF8FAB"/>
+    </linearGradient>
+    <linearGradient id="noseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF9EB5"/>
+      <stop offset="100%" style="stop-color:#FF7B95"/>
+    </linearGradient>
+    
+    <!-- 艺术字渐变 -->
+    <linearGradient id="miGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B9D"/>
+      <stop offset="30%" style="stop-color:#FF8E72"/>
+      <stop offset="70%" style="stop-color:#FFB347"/>
+      <stop offset="100%" style="stop-color:#FF6B9D"/>
+    </linearGradient>
+    <linearGradient id="miGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF8E72"/>
+      <stop offset="50%" style="stop-color:#FFB347"/>
+      <stop offset="100%" style="stop-color:#FF6B9D"/>
+    </linearGradient>
+    
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#FFB6C1" flood-opacity="0.4"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- ========== 左侧：可爱的哈基米猫 ========== -->
+  <g transform="translate(-15, 15)">
+    <!-- 左耳 -->
+    <path d="M35 60 C25 30, 45 10, 65 40 C65 40, 60 55, 35 60Z" fill="url(#bodyGrad)" stroke="#FFCAD4" stroke-width="2"/>
+    <path d="M40 55 C35 35, 48 23, 60 40 C60 40, 58 50, 40 55Z" fill="url(#earInnerGrad)"/>
+    
+    <!-- 右耳 -->
+    <path d="M135 60 C145 30, 125 10, 105 40 C105 40, 110 55, 135 60Z" fill="url(#bodyGrad)" stroke="#FFCAD4" stroke-width="2"/>
+    <path d="M130 55 C135 35, 122 23, 110 40 C110 40, 112 50, 130 55Z" fill="url(#earInnerGrad)"/>
+    
+    <!-- 头部 -->
+    <ellipse cx="85" cy="95" rx="55" ry="48" fill="url(#bodyGrad)" stroke="#FFCAD4" stroke-width="2" filter="url(#softShadow)"/>
+    
+    <!-- 左眼 - 大圆眼 -->
+    <ellipse cx="60" cy="88" rx="14" ry="16" fill="#FFFFFF"/>
+    <ellipse cx="62" cy="90" rx="9" ry="11" fill="#2D2D2D"/>
+    <circle cx="65" cy="85" r="3.5" fill="#FFFFFF"/>
+    <circle cx="59" cy="93" r="2" fill="#FFFFFF"/>
+    
+    <!-- 右眼 - 大圆眼 -->
+    <ellipse cx="110" cy="88" rx="14" ry="16" fill="#FFFFFF"/>
+    <ellipse cx="112" cy="90" rx="9" ry="11" fill="#2D2D2D"/>
+    <circle cx="115" cy="85" r="3.5" fill="#FFFFFF"/>
+    <circle cx="109" cy="93" r="2" fill="#FFFFFF"/>
+    
+    <!-- 鼻子 -->
+    <path d="M85 103 L80 111 L90 111 Z" fill="url(#noseGrad)"/>
+    
+    <!-- 嘴巴 - 可爱的w型 -->
+    <path d="M85 111 Q85 117, 78 115" fill="none" stroke="#FF8FAB" stroke-width="2" stroke-linecap="round"/>
+    <path d="M85 111 Q85 117, 92 115" fill="none" stroke="#FF8FAB" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 胡须 -->
+    <path d="M50 102 Q35 99, 25 95" fill="none" stroke="#FFCAD4" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M50 109 Q35 109, 25 111" fill="none" stroke="#FFCAD4" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M50 116 Q38 122, 30 129" fill="none" stroke="#FFCAD4" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M120 102 Q135 99, 145 95" fill="none" stroke="#FFCAD4" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M120 109 Q135 109, 145 111" fill="none" stroke="#FFCAD4" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M120 116 Q132 122, 140 129" fill="none" stroke="#FFCAD4" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- 腮红 -->
+    <ellipse cx="45" cy="112" rx="10" ry="6" fill="#FFB6C1" opacity="0.5"/>
+    <ellipse cx="125" cy="112" rx="10" ry="6" fill="#FFB6C1" opacity="0.5"/>
+  </g>
+  
+  <!-- ========== 右侧：艺术字 "米" ========== -->
+  <g transform="translate(160, 0)" filter="url(#glow)">
+    <!-- 横 -->
+    <path d="M25 100 Q80 90, 135 100" stroke="url(#miGrad)" stroke-width="12" stroke-linecap="round" fill="none"/>
+    
+    <!-- 竖 -->
+    <path d="M80 28 Q78 100, 80 172" stroke="url(#miGrad)" stroke-width="12" stroke-linecap="round" fill="none"/>
+    
+    <!-- 左上撇 -->
+    <path d="M80 100 Q62 68, 35 38" stroke="url(#miGrad2)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    
+    <!-- 右上捺 -->
+    <path d="M80 100 Q98 68, 125 38" stroke="url(#miGrad2)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    
+    <!-- 左下撇 -->
+    <path d="M80 100 Q62 132, 35 162" stroke="url(#miGrad2)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    
+    <!-- 右下捺 -->
+    <path d="M80 100 Q98 132, 125 162" stroke="url(#miGrad2)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    
+    <!-- 中心装饰 -->
+    <circle cx="80" cy="100" r="8" fill="url(#miGrad)"/>
+    <circle cx="80" cy="100" r="4" fill="#FFFFFF"/>
+  </g>
+</svg>
